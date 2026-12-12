@@ -1,18 +1,4 @@
-"""
-Motor de detección de KikaiGuard.
 
-Cada archivo recibe un PUNTAJE de 0 a 100 sumando señales sospechosas:
-  - Nombre engañoso: doble extensión, carácter invisible RLO, relleno de espacios,
-    nombre de proceso de Windows fuera de su carpeta, lista negra.
-  - Contenido que no coincide con la extensión (un ".jpg" que en realidad es un .exe).
-  - Ubicación peligrosa: carpeta de Inicio, Temp, raíz de una USB.
-  - Scripts con instrucciones típicas de malware (descargas ocultas, PowerShell codificado…).
-  - Accesos directos que lanzan comandos (virus de accesos directos de USB).
-  - Huella SHA256 de malware conocido.
-  - Marca de descarga de internet y firma digital del archivo.
-
-Después se investiga el origen de cada amenaza y se generan recomendaciones.
-"""
 import os
 import re
 import json
