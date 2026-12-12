@@ -1,0 +1,35 @@
+[
+  {
+    "fecha": "18/11/2026 07:43",
+    "total": 1,
+    "amenazas": 0,
+    "alto": 0,
+    "medio": 0,
+    "bajo": 0,
+    "duracion": 0.0,
+    "cancelado": false,
+    "informe": "/home/brick/Descargas/KikaiGuard/informes/informe_20261118_074317.html"
+  },
+  {
+    "fecha": "18/11/2026 07:43",
+    "total": 0,
+    "amenazas": 0,
+    "alto": 0,
+    "medio": 0,
+    "bajo": 0,
+    "duracion": 0.0,
+    "cancelado": false,
+    "informe": "/home/brick/Descargas/KikaiGuard/informes/informe_20261118_074301.html"
+  },
+  {
+    "fecha": "18/11/2026 07:42",
+    "total": 0,
+    "amenazas": 0,
+    "alto": 0,
+    "medio": 0,
+    "bajo": 0,
+    "duracion": 0.0,
+    "cancelado": false,
+    "informe": "/home/brick/Descargas/KikaiGuard/informes/informe_20261118_074210.html"
+  }
+]
